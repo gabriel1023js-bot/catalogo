@@ -12,3 +12,4 @@ C:\Users\70711113408\lista\lista\obj\Debug\net8.0\refint\lista.dll
 C:\Users\70711113408\lista\lista\obj\Debug\net8.0\lista.pdb
 C:\Users\70711113408\lista\lista\obj\Debug\net8.0\lista.genruntimeconfig.cache
 C:\Users\70711113408\lista\lista\obj\Debug\net8.0\ref\lista.dll
+C:\Users\70711113408\lista\lista\obj\Debug\net8.0\lista.sourcelink.json

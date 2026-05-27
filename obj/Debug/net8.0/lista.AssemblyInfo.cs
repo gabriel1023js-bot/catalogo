@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("lista")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+73e45f949e1aba9f4fc9d816f7eebbddd2e9e5ea")]
 [assembly: System.Reflection.AssemblyProductAttribute("lista")]
 [assembly: System.Reflection.AssemblyTitleAttribute("lista")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
